@@ -1,0 +1,31 @@
+{
+  "ambientes": [
+    {
+      "id": "A-101",
+      "tipo": "Aula",
+      "capacidad": 30,
+      "ocupacionActual": 25
+    },
+    {
+      "id": "L-201",
+      "tipo": "Laboratorio",
+      "capacidad": 20,
+      "ocupacionActual": 18
+    }
+  ],
+  "carreras": [
+    {
+      "nombre": "Desarrollo de Software",
+      "alumnos": 150
+    },
+    {
+      "nombre": "Soporte TI",
+      "alumnos": 120
+    }
+  ],
+  "metas": {
+    "202620": {
+      "nuevosAlumnos": 300
+    }
+  }
+}
